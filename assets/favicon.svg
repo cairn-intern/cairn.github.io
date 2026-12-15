@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
   <style>
-    .capstone { fill: #a8553c; }
+    .capstone { fill: #181c23; }
     @media (prefers-color-scheme: dark) { .capstone { fill: #f6e3d3; } }
   </style>
   <circle class="capstone" cx="24" cy="13" r="4.25" fill="#f6e3d3"/>

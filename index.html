@@ -25,7 +25,7 @@
         --faint: #a39e96;
         --line: #181c231f;
         --accent: #d97757;
-        --capstone: #a8553c;
+        --capstone: #181c23;
         --accent-strong: #c25e3f;
         --accent-hover: #e58a6b;
         --on-accent: #181c23;
@@ -104,7 +104,7 @@
       }
       .brand:hover { color: inherit; }
       /* The capstone colour comes from the --capstone variable:
-         deep terracotta #a8553c in the light palette, where the
+         charcoal black #181c23 in the light palette, where the
          cream #f6e3d3 would vanish on the light background, and
          cream in the dark palette, exactly as before. */
       .brand .capstone { fill: var(--capstone); }
@@ -895,13 +895,14 @@
           { back: [190, 160, 135], front: [246, 227, 211] }
         ];
         // In light mode the cream capstone is nearly white and
-        // vanishes on the light background, so tier 2 inverts to the
-        // deep terracotta family; tiers 0 and 1 are unchanged. The
-        // dark palette above is the original, untouched.
+        // vanishes on the light background, so tier 2 flips to the
+        // charcoal black #181c23 of the earlier site builds; tiers
+        // 0 and 1 are unchanged. The dark palette above is the
+        // original, untouched.
         var TIER_COLORS_LIGHT = [
           { back: [102, 48, 32], front: [168, 85, 60] },
           { back: [150, 74, 50], front: [217, 119, 87] },
-          { back: [102, 48, 32], front: [168, 85, 60] }
+          { back: [24, 28, 35], front: [24, 28, 35] }
         ];
         var schemeQuery = window.matchMedia('(prefers-color-scheme: dark)');
         function tierColors() {
